@@ -7,33 +7,9 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-11-28 |
+| LastScraped | 2026-12-06 |
 
-## Jobs (8)
-
-### LACATUS MECANIC
-
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3451673](https://mediere.anofm.ro/app/module/mediere/job/3451673)
-- **Location**: TARGU JIU
-- **Work Mode**: on-site
-- **Tags**: altele, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-medie-intre-3-si-5-ani
-- **Status**: scraped
-
-### OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA
-
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3451668](https://mediere.anofm.ro/app/module/mediere/job/3451668)
-- **Location**: TARGU JIU
-- **Work Mode**: on-site
-- **Tags**: altele, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
-### SUDOR
-
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3451658](https://mediere.anofm.ro/app/module/mediere/job/3451658)
-- **Location**: TARGU JIU
-- **Work Mode**: on-site
-- **Tags**: altele, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-medie-intre-3-si-5-ani
-- **Status**: scraped
+## Jobs (4)
 
 ### LACATUS MECANIC
 
@@ -57,12 +33,6 @@
 - **Location**: Târgu Jiu
 - **Status**: scraped
 
-### Operator La Masini-unelte Cu Comanda Numerica
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/operator-la-masini-unelte-cu-comanda-numerica-in-targu-jiu-1734412.html](https://www.jobrapid.ro/locuri-de-munca/operator-la-masini-unelte-cu-comanda-numerica-in-targu-jiu-1734412.html)
-- **Location**: Târgu Jiu
-- **Status**: scraped
-
 ### Sudor
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/sudor-in-targu-jiu-1732973.html](https://www.jobrapid.ro/locuri-de-munca/sudor-in-targu-jiu-1732973.html)
@@ -70,4 +40,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-11-28T15:11:49Z_
+_Generated at 2026-12-06T15:21:59Z_
