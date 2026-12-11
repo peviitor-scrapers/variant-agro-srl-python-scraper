@@ -7,9 +7,17 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-10 |
+| LastScraped | 2026-12-11 |
 
-## Jobs (4)
+## Jobs (6)
+
+### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3468945](https://mediere.anofm.ro/app/module/mediere/job/3468945)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, primar-fara-studii, fara-experienta-0-ani
+- **Status**: scraped
 
 ### LACATUS MECANIC
 
@@ -27,6 +35,12 @@
 - **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
+### Muncitor Necalificat La Asamblarea, Montarea Pieselor
+
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html)
+- **Location**: Târgu Jiu
+- **Status**: scraped
+
 ### Lacatus Mecanic
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/lacatus-mecanic-in-targu-jiu-1732980.html](https://www.jobrapid.ro/locuri-de-munca/lacatus-mecanic-in-targu-jiu-1732980.html)
@@ -40,4 +54,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-10T22:05:19Z_
+_Generated at 2026-12-11T22:58:53Z_
