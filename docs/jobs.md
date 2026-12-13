@@ -7,9 +7,17 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-12 |
+| LastScraped | 2026-12-13 |
 
-## Jobs (6)
+## Jobs (8)
+
+### SEF BIROU/SERVICIU ADMINISTRATIV
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3469280](https://mediere.anofm.ro/app/module/mediere/job/3469280)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: administrativ-secretariat, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
 
 ### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
 
@@ -35,6 +43,12 @@
 - **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
+### Sef Birou/serviciu Administrativ
+
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/sef-birou-serviciu-administrativ-in-targu-jiu-1739610.html](https://www.jobrapid.ro/locuri-de-munca/sef-birou-serviciu-administrativ-in-targu-jiu-1739610.html)
+- **Location**: Târgu Jiu
+- **Status**: scraped
+
 ### Muncitor Necalificat La Asamblarea, Montarea Pieselor
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html)
@@ -54,4 +68,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-12T21:43:39Z_
+_Generated at 2026-12-13T21:00:30Z_
