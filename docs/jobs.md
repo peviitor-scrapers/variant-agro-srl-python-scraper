@@ -11,6 +11,14 @@
 
 ## Jobs (9)
 
+### TEHNICIAN MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3471783](https://mediere.anofm.ro/app/module/mediere/job/3471783)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
 ### STIVUITORIST
 
 - **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3470517](https://mediere.anofm.ro/app/module/mediere/job/3470517)
@@ -49,12 +57,6 @@
 - **Location**: Târgu Jiu
 - **Status**: scraped
 
-### Sef Birou/serviciu Administrativ
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/sef-birou-serviciu-administrativ-in-targu-jiu-1739610.html](https://www.jobrapid.ro/locuri-de-munca/sef-birou-serviciu-administrativ-in-targu-jiu-1739610.html)
-- **Location**: Târgu Jiu
-- **Status**: scraped
-
 ### Muncitor Necalificat La Asamblarea, Montarea Pieselor
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html)
@@ -74,4 +76,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-16T01:59:38Z_
+_Generated at 2026-12-16T16:48:18Z_
