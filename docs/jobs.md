@@ -7,16 +7,16 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-15 |
+| LastScraped | 2026-12-16 |
 
-## Jobs (8)
+## Jobs (9)
 
-### SEF BIROU/SERVICIU ADMINISTRATIV
+### STIVUITORIST
 
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3469280](https://mediere.anofm.ro/app/module/mediere/job/3469280)
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3470517](https://mediere.anofm.ro/app/module/mediere/job/3470517)
 - **Location**: TARGU JIU
 - **Work Mode**: on-site
-- **Tags**: administrativ-secretariat, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, gimnazial-scoala-generala, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
 ### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
@@ -41,6 +41,12 @@
 - **Location**: TARGU JIU
 - **Work Mode**: on-site
 - **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### Stivuitorist
+
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html](https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html)
+- **Location**: Târgu Jiu
 - **Status**: scraped
 
 ### Sef Birou/serviciu Administrativ
@@ -68,4 +74,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-15T00:50:07Z_
+_Generated at 2026-12-16T01:59:38Z_
