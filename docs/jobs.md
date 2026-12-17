@@ -7,16 +7,16 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-16 |
+| LastScraped | 2026-12-17 |
 
-## Jobs (9)
+## Jobs (10)
 
-### TEHNICIAN MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
+### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
 
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3471783](https://mediere.anofm.ro/app/module/mediere/job/3471783)
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3472590](https://mediere.anofm.ro/app/module/mediere/job/3472590)
 - **Location**: TARGU JIU
 - **Work Mode**: on-site
-- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, primar-fara-studii, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
 ### STIVUITORIST
@@ -51,6 +51,12 @@
 - **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
+### Tehnician Mentenanta Mecanica Echipamente Industriale
+
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/tehnician-mentenanta-mecanica-echipamente-industriale-in-targu-jiu-1740399.html](https://www.jobrapid.ro/locuri-de-munca/tehnician-mentenanta-mecanica-echipamente-industriale-in-targu-jiu-1740399.html)
+- **Location**: Târgu Jiu
+- **Status**: scraped
+
 ### Stivuitorist
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html](https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html)
@@ -76,4 +82,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-16T16:48:18Z_
+_Generated at 2026-12-17T12:32:39Z_
