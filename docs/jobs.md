@@ -7,9 +7,9 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-17 |
+| LastScraped | 2026-12-18 |
 
-## Jobs (10)
+## Jobs (9)
 
 ### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
 
@@ -51,21 +51,15 @@
 - **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
-### Tehnician Mentenanta Mecanica Echipamente Industriale
+### Muncitor Necalificat La Asamblarea, Montarea Pieselor
 
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/tehnician-mentenanta-mecanica-echipamente-industriale-in-targu-jiu-1740399.html](https://www.jobrapid.ro/locuri-de-munca/tehnician-mentenanta-mecanica-echipamente-industriale-in-targu-jiu-1740399.html)
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html)
 - **Location**: Târgu Jiu
 - **Status**: scraped
 
 ### Stivuitorist
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html](https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html)
-- **Location**: Târgu Jiu
-- **Status**: scraped
-
-### Muncitor Necalificat La Asamblarea, Montarea Pieselor
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html](https://www.jobrapid.ro/locuri-de-munca/muncitor-necalificat-la-asamblarea-montarea-pieselor-in-targu-jiu-1739515.html)
 - **Location**: Târgu Jiu
 - **Status**: scraped
 
@@ -82,4 +76,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-17T12:32:39Z_
+_Generated at 2026-12-18T12:08:06Z_
