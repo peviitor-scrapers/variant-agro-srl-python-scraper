@@ -7,9 +7,9 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-18 |
+| LastScraped | 2026-12-19 |
 
-## Jobs (9)
+## Jobs (7)
 
 ### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
 
@@ -17,22 +17,6 @@
 - **Location**: TARGU JIU
 - **Work Mode**: on-site
 - **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, primar-fara-studii, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
-### STIVUITORIST
-
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3470517](https://mediere.anofm.ro/app/module/mediere/job/3470517)
-- **Location**: TARGU JIU
-- **Work Mode**: on-site
-- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, gimnazial-scoala-generala, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
-### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
-
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3468945](https://mediere.anofm.ro/app/module/mediere/job/3468945)
-- **Location**: TARGU JIU
-- **Work Mode**: on-site
-- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, primar-fara-studii, fara-experienta-0-ani
 - **Status**: scraped
 
 ### LACATUS MECANIC
@@ -76,4 +60,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-18T12:08:06Z_
+_Generated at 2026-12-19T11:37:11Z_
