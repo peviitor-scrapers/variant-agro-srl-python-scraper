@@ -7,9 +7,9 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-19 |
+| LastScraped | 2026-12-20 |
 
-## Jobs (7)
+## Jobs (6)
 
 ### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
 
@@ -41,12 +41,6 @@
 - **Location**: Târgu Jiu
 - **Status**: scraped
 
-### Stivuitorist
-
-- **URL**: [https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html](https://www.jobrapid.ro/locuri-de-munca/stivuitorist-in-targu-jiu-1740002.html)
-- **Location**: Târgu Jiu
-- **Status**: scraped
-
 ### Lacatus Mecanic
 
 - **URL**: [https://www.jobrapid.ro/locuri-de-munca/lacatus-mecanic-in-targu-jiu-1732980.html](https://www.jobrapid.ro/locuri-de-munca/lacatus-mecanic-in-targu-jiu-1732980.html)
@@ -60,4 +54,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-19T11:37:11Z_
+_Generated at 2026-12-20T11:44:58Z_
