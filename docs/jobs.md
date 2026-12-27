@@ -7,7 +7,7 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-26 |
+| LastScraped | 2026-12-27 |
 
 ## Jobs (4)
 
@@ -44,4 +44,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-26T12:35:43Z_
+_Generated at 2026-12-27T12:47:27Z_
