@@ -7,9 +7,57 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-27 |
+| LastScraped | 2026-12-28 |
 
-## Jobs (4)
+## Jobs (10)
+
+### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477731](https://mediere.anofm.ro/app/module/mediere/job/3477731)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, primar-fara-studii, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### LACATUS MECANIC
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477728](https://mediere.anofm.ro/app/module/mediere/job/3477728)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477725](https://mediere.anofm.ro/app/module/mediere/job/3477725)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### STIVUITORIST
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477719](https://mediere.anofm.ro/app/module/mediere/job/3477719)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, gimnazial-scoala-generala, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### SEF DEPOZIT
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477716](https://mediere.anofm.ro/app/module/mediere/job/3477716)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### ASISTENT MANAGER
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3477713](https://mediere.anofm.ro/app/module/mediere/job/3477713)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, liceal-liceu-teoretic, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
 
 ### FEMEIE DE SERVICIU
 
@@ -44,4 +92,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-27T12:47:27Z_
+_Generated at 2026-12-28T15:46:42Z_
