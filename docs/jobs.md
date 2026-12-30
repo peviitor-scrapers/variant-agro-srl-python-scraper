@@ -7,9 +7,17 @@
 | CIF | 41873878 |
 | Brand | Variant Agro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-29 |
+| LastScraped | 2026-12-30 |
 
-## Jobs (10)
+## Jobs (11)
+
+### SEF ATELIER INDUSTRIA PRELUCRATOARE
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3478740](https://mediere.anofm.ro/app/module/mediere/job/3478740)
+- **Location**: TARGU JIU
+- **Work Mode**: on-site
+- **Tags**: productie-logistica, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, universitar-invatamant-superior, experienta-medie-intre-3-si-5-ani
+- **Status**: scraped
 
 ### MUNCITOR NECALIFICAT LA ASAMBLAREA, MONTAREA PIESELOR
 
@@ -92,4 +100,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-29T14:40:31Z_
+_Generated at 2026-12-30T13:47:25Z_
